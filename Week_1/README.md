@@ -3,11 +3,11 @@
 A turn-based 2D terminal grid game written in C++.
 
 ## Controls
-- `w` + Enter — Move up
-- `a` + Enter — Move left
-- `s` + Enter — Move down
-- `d` + Enter — Move right
-- `q` + Enter — Quit game
+- `w` / `W` + Enter — Move up
+- `a` / `A` + Enter — Move left
+- `s` / `S` + Enter — Move down
+- `d` / `D` + Enter — Move right
+- `q` / `Q` + Enter — Quit game
 
 ## Features
 - 10×10 grid with random player spawn (`@`), one static goal (`G` at `(8, 8)`), and a second randomly placed goal (`G`).
@@ -19,12 +19,12 @@ A turn-based 2D terminal grid game written in C++.
 
 **Windows (PowerShell):**
 ```powershell
-g++ -std=c++20 -static main.cpp -o game.exe
+g++ -std=c++17 -static main.cpp -o game.exe
 .\game.exe
 ```
 
 **Linux / macOS:**
 ```bash
-g++ -std=c++20 main.cpp -o game
+g++ -std=c++17 main.cpp -o game
 ./game
 ```

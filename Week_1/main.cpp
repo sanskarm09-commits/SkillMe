@@ -35,11 +35,11 @@ void printCloser(int x, int y, int gx, int gy, int g2x, int g2y) {
     int d2 = manhattan(x, y, g2x, g2y);
 
     if (d1 < d2) {
-        cout << "Closer goal: Goal 1 (" << gx << ", " << gy << ") - " << d1 << " steps\n";
+        cout << "Closer goal: Goal 1 (" << gx << ", " << gy << ") - " << d1 << (d1 == 1 ? " step\n" : " steps\n");
     } else if (d2 < d1) {
-        cout << "Closer goal: Goal 2 (" << g2x << ", " << g2y << ") - " << d2 << " steps\n";
+        cout << "Closer goal: Goal 2 (" << g2x << ", " << g2y << ") - " << d2 << (d2 == 1 ? " step\n" : " steps\n");
     } else {
-        cout << "Closer goal: Both equally close - " << d1 << " steps\n";
+        cout << "Closer goal: Both equally close - " << d1 << (d1 == 1 ? " step\n" : " steps\n");
     }
 }
 
